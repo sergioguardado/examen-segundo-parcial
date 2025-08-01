@@ -1,0 +1,10 @@
+C:\Users\sergio.guardado\Downloads\examen 2 parcial\project _examen\project _examen\bin\Debug\project _examen.exe.config
+C:\Users\sergio.guardado\Downloads\examen 2 parcial\project _examen\project _examen\bin\Debug\project _examen.exe
+C:\Users\sergio.guardado\Downloads\examen 2 parcial\project _examen\project _examen\bin\Debug\project _examen.pdb
+C:\Users\sergio.guardado\Downloads\examen 2 parcial\project _examen\project _examen\obj\Debug\project _examen.csproj.AssemblyReference.cache
+C:\Users\sergio.guardado\Downloads\examen 2 parcial\project _examen\project _examen\obj\Debug\project__examen.Form1.resources
+C:\Users\sergio.guardado\Downloads\examen 2 parcial\project _examen\project _examen\obj\Debug\project__examen.Properties.Resources.resources
+C:\Users\sergio.guardado\Downloads\examen 2 parcial\project _examen\project _examen\obj\Debug\project _examen.csproj.GenerateResource.cache
+C:\Users\sergio.guardado\Downloads\examen 2 parcial\project _examen\project _examen\obj\Debug\project _examen.csproj.CoreCompileInputs.cache
+C:\Users\sergio.guardado\Downloads\examen 2 parcial\project _examen\project _examen\obj\Debug\project _examen.exe
+C:\Users\sergio.guardado\Downloads\examen 2 parcial\project _examen\project _examen\obj\Debug\project _examen.pdb
